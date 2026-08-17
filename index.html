@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kieran • Developer</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: "Inter", sans-serif;
+            background: radial-gradient(circle at top, #0a0a0a, #0f0f0f 70%);
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            text-align: center;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 40px;
+            border-radius: 20px;
+            width: 90%;
+            max-width: 480px;
+            backdrop-filter: blur(12px);
+            box-shadow: 0 0 50px rgba(0,0,0,0.5);
+        }
+
+        .pfp {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid rgba(255,255,255,0.25);
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            font-size: 28px;
+            margin: 0;
+        }
+
+        .tagline {
+            font-size: 14px;
+            opacity: 0.8;
+            margin-top: 6px;
+            margin-bottom: 25px;
+        }
+
+        /* Gradient skill cards */
+        .skills {
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+        }
+
+        .skill {
+            background: linear-gradient(180deg, #1e0777 0%, #0b5484 100%);
+            padding: 14px;
+            border-radius: 12px;
+            font-size: 15px;
+            border: 1px solid rgba(255,255,255,0.15);
+            position: relative;
+            cursor: pointer;
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+            box-shadow: 0 0 15px rgba(30, 7, 119, 0.4);
+        }
+
+        .skill:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 0 25px rgba(11, 84, 132, 0.6);
+        }
+
+        /* Timeline markers */
+        .timeline {
+            margin-top: 25px;
+            display: flex;
+            justify-content: center;
+            gap: 22px;
+        }
+
+        .marker {
+            width: 18px;
+            height: 18px;
+            background: linear-gradient(180deg, #1e0777, #0b5484);
+            border-radius: 50%;
+            position: relative;
+            cursor: pointer;
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+            box-shadow: 0 0 10px rgba(11, 84, 132, 0.5);
+        }
+
+        .marker:hover {
+            transform: scale(1.25);
+            box-shadow: 0 0 18px rgba(11, 84, 132, 0.8);
+        }
+
+        /* Hover image preview */
+        .marker:hover .preview {
+            opacity: 1;
+            transform: translate(-50%, -130%) scale(1);
+        }
+
+        .preview {
+            position: absolute;
+            left: 50%;
+            top: -10px;
+            transform: translate(-50%, -130%) scale(0.95);
+            opacity: 0;
+            transition: all 0.3s ease;
+            background: rgba(0,0,0,0.85);
+            padding: 10px;
+            border-radius: 12px;
+            border: 1px solid rgba(255,255,255,0.2);
+            box-shadow: 0 0 20px rgba(0,0,0,0.6);
+        }
+
+        .preview img {
+            width: 260px;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        footer {
+            margin-top: 25px;
+            font-size: 12px;
+            opacity: 0.6;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <img src="profile.jpeg" class="pfp" alt="Profile Image">
+
+        <h1>Kieran <span style="opacity:0.6;">• he/him</span></h1>
+        <div class="tagline">If your life had a theme song…</div>
+
+        <div class="skills">
+            <div class="skill">⭐ Experienced ROBLOX Developer</div>
+            <div class="skill">💻 Intermediate Web & Software Designer</div>
+        </div>
+
+        <div class="timeline">
+            <div class="marker">
+                <div class="preview">
+                    <img src="1.png" alt="Past Work 1">
+                </div>
+            </div>
+
+            <div class="marker">
+                <div class="preview">
+                    <img src="ari.png" alt="Past Work 2">
+                </div>
+            </div>
+
+            <div class="marker">
+                <div class="preview">
+                    <img src="scs.png" alt="Past Work 3">
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            © 2026 Kieran — GitHub Landing Page
+        </footer>
+    </div>
+
+</body>
+</html>
